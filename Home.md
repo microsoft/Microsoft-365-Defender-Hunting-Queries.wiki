@@ -1,7 +1,5 @@
 Welcome to the Microsoft-365-Defender-Hunting-Queries wiki!
 
-Advanced hunting in Microsoft Threat Protection—available in the Microsoft 365 security center with a valid license ([Get Started](https://docs.microsoft.com/en-us/microsoft-365/security/defender/m365d-enable?view=o365-worldwide)) you can deep dive and hunt across data from various workspaces in your Microsoft 365 environment. 
+This repo contains sample queries for advanced hunting in Microsoft 365 Defender. With these sample queries, you can start to experience advanced hunting, including the types of data that it covers and the query language it supports. You can also explore a variety of attack techniques and how they may be surfaced through advanced hunting.
 
-You can work with [Kusto queries](https://docs.microsoft.com/en-us/azure/data-explorer/kusto/query/), plus you have the convenience of switching to richer views made possible by the various integrated solutions. For example, you can drilldown from a query to dedicated pages with comprehensive contextual information about specific alerts, devices, users, domains, IP addresses, and even software vulnerabilities.
- 
-The specialized data set is organized in a [manageable schema](https://docs.microsoft.com/en-us/microsoft-365/security/defender/advanced-hunting-schema-tables?view=o365-worldwide) covering security-sensitive event and entity information, such as device info, network configuration info, process events, registry events, logon events, file events, and email events. Microsoft will continually incorporate more information into this schema. 
+Advanced hunting queries provide a great starting point for locating and investigating suspicious behavior, and they can be customized to fit your organization's unique environment. Further, you can use these queries to build custom detection rules if you determine that behaviors, events, or data from the advanced hunting query helps you surface potential threats. 
